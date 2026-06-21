@@ -1,0 +1,6 @@
+{
+  "name": "Jay Tejaji Manav Seva Trust",
+  "description": "Interactive website for the Jay Tejaji Manav Seva Trust in Barmer, Rajasthan, showcasing initiatives like residential blocks, community kitchens, livestock centers, and desert plantation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
